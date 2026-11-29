@@ -1,6 +1,7 @@
 # Ex.No: 3  Basic movements in Unity 
-### DATE:                                                                            
-### REGISTER NUMBER : 
+### DATE: 29.11.2026      
+### DEVELOPED BY : VIMALRAJ B
+### REGISTER NUMBER : 212224230304
 ### AIM: 
  To learn the basic movements translation,scaling and rotation of game objects through code.
 ### Procedure:
@@ -58,9 +59,11 @@ public class TransformOperations : MonoBehaviour
 ```
 ### Output:
 
+<img width="907" height="473" alt="image" src="https://github.com/user-attachments/assets/8767eabd-50a4-4737-8666-18f1ffb896b0" />
 
 
 
+<img width="909" height="497" alt="image" src="https://github.com/user-attachments/assets/8884e580-e47b-4ff3-a000-1248a1fdd7fa" />
 
 
 
